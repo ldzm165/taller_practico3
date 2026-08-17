@@ -1,0 +1,193 @@
+﻿cod_provincia,provincia_fuente,periodo,tipo_indicador,valor_indicador,unidad,fuente_datos,provincia_oficial,region
+01,Azuay,2026-01,empleo_formal_pct,43.4,porcentaje,Administrativo,Azuay,Sierra
+01,Azuay,2026-01,estudiantes_matriculados,18923.0,personas,Portal público,Azuay,Sierra
+01,Azuay,2026-01,indice_condicion_socioeconomica,57.81,indice_0_100,Captura territorial,Azuay,Sierra
+01,Azuay,2026-01,movilidad_promedio_diaria,105.8,viajes_por_1000_hab,Coordinación regional,Azuay,Sierra
+01,Azuay,2026-02,empleo_formal_pct,41.13,porcentaje,Administrativo,Azuay,Sierra
+01,Azuay,2026-02,estudiantes_matriculados,19216.0,personas,Portal público,Azuay,Sierra
+01,Azuay,2026-02,indice_condicion_socioeconomica,57.13,indice_0_100,Captura territorial,Azuay,Sierra
+01,Azuay,2026-02,movilidad_promedio_diaria,110.8,viajes_por_1000_hab,Coordinación regional,Azuay,Sierra
+02,Bolívar,2026-01,empleo_formal_pct,42.28,porcentaje,Administrativo,Bolívar,Sierra
+02,Bolívar,2026-01,estudiantes_matriculados,19779.0,personas,Portal público,Bolívar,Sierra
+02,Bolívar,2026-01,indice_condicion_socioeconomica,55.3,indice_0_100,Captura territorial,Bolívar,Sierra
+02,Bolívar,2026-01,movilidad_promedio_diaria,102.9,viajes_por_1000_hab,Coordinación regional,Bolívar,Sierra
+02,Bolívar,2026-02,empleo_formal_pct,42.82,porcentaje,Administrativo,Bolívar,Sierra
+02,Bolívar,2026-02,estudiantes_matriculados,20263.0,personas,Portal público,Bolívar,Sierra
+02,Bolívar,2026-02,indice_condicion_socioeconomica,58.54,indice_0_100,Captura territorial,Bolívar,Sierra
+02,Bolívar,2026-02,movilidad_promedio_diaria,107.0,viajes_por_1000_hab,Coordinación regional,Bolívar,Sierra
+03,Cañar,2026-01,empleo_formal_pct,45.28,porcentaje,Administrativo,Cañar,Sierra
+03,Cañar,2026-01,estudiantes_matriculados,20464.0,personas,Portal público,Cañar,Sierra
+03,Cañar,2026-01,indice_condicion_socioeconomica,59.49,indice_0_100,Captura territorial,Cañar,Sierra
+03,Cañar,2026-01,movilidad_promedio_diaria,111.4,viajes_por_1000_hab,Coordinación regional,Cañar,Sierra
+03,Cañar,2026-02,empleo_formal_pct,45.78,porcentaje,Administrativo,Cañar,Sierra
+03,Cañar,2026-02,estudiantes_matriculados,21023.0,personas,Portal público,Cañar,Sierra
+03,Cañar,2026-02,indice_condicion_socioeconomica,57.46,indice_0_100,Captura territorial,Cañar,Sierra
+03,Cañar,2026-02,movilidad_promedio_diaria,114.6,viajes_por_1000_hab,Coordinación regional,Cañar,Sierra
+04,Carchi,2026-01,empleo_formal_pct,46.76,porcentaje,Administrativo,Carchi,Sierra
+04,Carchi,2026-01,estudiantes_matriculados,21173.0,personas,Portal público,Carchi,Sierra
+04,Carchi,2026-01,indice_condicion_socioeconomica,58.71,indice_0_100,Captura territorial,Carchi,Sierra
+04,Carchi,2026-01,movilidad_promedio_diaria,111.6,viajes_por_1000_hab,Coordinación regional,Carchi,Sierra
+04,Carchi,2026-02,empleo_formal_pct,43.53,porcentaje,Administrativo,Carchi,Sierra
+04,Carchi,2026-02,estudiantes_matriculados,21775.0,personas,Portal público,Carchi,Sierra
+04,Carchi,2026-02,indice_condicion_socioeconomica,60.13,indice_0_100,Captura territorial,Carchi,Sierra
+04,Carchi,2026-02,movilidad_promedio_diaria,117.8,viajes_por_1000_hab,Coordinación regional,Carchi,Sierra
+05,Cotopaxi,2026-01,empleo_formal_pct,45.11,porcentaje,Administrativo,Cotopaxi,Sierra
+05,Cotopaxi,2026-01,estudiantes_matriculados,22496.0,personas,Portal público,Cotopaxi,Sierra
+05,Cotopaxi,2026-01,indice_condicion_socioeconomica,61.36,indice_0_100,Captura territorial,Cotopaxi,Sierra
+05,Cotopaxi,2026-01,movilidad_promedio_diaria,115.7,viajes_por_1000_hab,Coordinación regional,Cotopaxi,Sierra
+05,Cotopaxi,2026-02,empleo_formal_pct,43.95,porcentaje,Administrativo,Cotopaxi,Sierra
+05,Cotopaxi,2026-02,estudiantes_matriculados,22700.0,personas,Portal público,Cotopaxi,Sierra
+05,Cotopaxi,2026-02,indice_condicion_socioeconomica,62.32,indice_0_100,Captura territorial,Cotopaxi,Sierra
+05,Cotopaxi,2026-02,movilidad_promedio_diaria,117.5,viajes_por_1000_hab,Coordinación regional,Cotopaxi,Sierra
+06,Chimborazo,2026-01,empleo_formal_pct,44.79,porcentaje,Administrativo,Chimborazo,Sierra
+06,Chimborazo,2026-01,estudiantes_matriculados,22967.0,personas,Portal público,Chimborazo,Sierra
+06,Chimborazo,2026-01,indice_condicion_socioeconomica,61.42,indice_0_100,Captura territorial,Chimborazo,Sierra
+06,Chimborazo,2026-01,movilidad_promedio_diaria,119.7,viajes_por_1000_hab,Coordinación regional,Chimborazo,Sierra
+06,Chimborazo,2026-02,empleo_formal_pct,47.03,porcentaje,Administrativo,Chimborazo,Sierra
+06,Chimborazo,2026-02,estudiantes_matriculados,,personas,Portal público,Chimborazo,Sierra
+06,Chimborazo,2026-02,indice_condicion_socioeconomica,62.26,indice_0_100,Captura territorial,Chimborazo,Sierra
+06,Chimborazo,2026-02,movilidad_promedio_diaria,127.6,viajes_por_1000_hab,Coordinación regional,Chimborazo,Sierra
+07,El Oro,2026-01,empleo_formal_pct,44.53,porcentaje,Administrativo,El Oro,Costa
+07,El Oro,2026-01,estudiantes_matriculados,24038.0,personas,Portal público,El Oro,Costa
+07,El Oro,2026-01,indice_condicion_socioeconomica,62.15,indice_0_100,Captura territorial,El Oro,Costa
+07,El Oro,2026-01,movilidad_promedio_diaria,124.2,viajes_por_1000_hab,Coordinación regional,El Oro,Costa
+07,El Oro,2026-02,empleo_formal_pct,46.19,porcentaje,Administrativo,El Oro,Costa
+07,El Oro,2026-02,estudiantes_matriculados,24426.0,personas,Portal público,El Oro,Costa
+07,El Oro,2026-02,indice_condicion_socioeconomica,62.0,indice_0_100,Captura territorial,El Oro,Costa
+07,El Oro,2026-02,movilidad_promedio_diaria,122.5,viajes_por_1000_hab,Coordinación regional,El Oro,Costa
+08,Esmeraldas,2026-01,empleo_formal_pct,48.35,porcentaje,Administrativo,Esmeraldas,Costa
+08,Esmeraldas,2026-01,estudiantes_matriculados,25070.0,personas,Portal público,Esmeraldas,Costa
+08,Esmeraldas,2026-01,indice_condicion_socioeconomica,62.89,indice_0_100,Captura territorial,Esmeraldas,Costa
+08,Esmeraldas,2026-01,movilidad_promedio_diaria,129.4,viajes_por_1000_hab,Coordinación regional,Esmeraldas,Costa
+08,Esmeraldas,2026-02,empleo_formal_pct,48.62,porcentaje,Administrativo,Esmeraldas,Costa
+08,Esmeraldas,2026-02,estudiantes_matriculados,25224.0,personas,Portal público,Esmeraldas,Costa
+08,Esmeraldas,2026-02,indice_condicion_socioeconomica,62.79,indice_0_100,Captura territorial,Esmeraldas,Costa
+08,Esmeraldas,2026-02,movilidad_promedio_diaria,132.1,viajes_por_1000_hab,Coordinación regional,Esmeraldas,Costa
+09,Guayas,2026-01,empleo_formal_pct,46.9,porcentaje,Administrativo,Guayas,Costa
+09,Guayas,2026-01,estudiantes_matriculados,25682.0,personas,Portal público,Guayas,Costa
+09,Guayas,2026-01,indice_condicion_socioeconomica,64.7,indice_0_100,Captura territorial,Guayas,Costa
+09,Guayas,2026-01,movilidad_promedio_diaria,131.5,viajes_por_1000_hab,Coordinación regional,Guayas,Costa
+09,Guayas,2026-02,empleo_formal_pct,49.55,porcentaje,Administrativo,Guayas,Costa
+09,Guayas,2026-02,estudiantes_matriculados,25907.0,personas,Portal público,Guayas,Costa
+09,Guayas,2026-02,indice_condicion_socioeconomica,64.01,indice_0_100,Captura territorial,Guayas,Costa
+09,Guayas,2026-02,movilidad_promedio_diaria,131.2,viajes_por_1000_hab,Coordinación regional,Guayas,Costa
+10,Imbabura,2026-01,empleo_formal_pct,50.55,porcentaje,Administrativo,Imbabura,Sierra
+10,Imbabura,2026-01,estudiantes_matriculados,26434.0,personas,Portal público,Imbabura,Sierra
+10,Imbabura,2026-01,indice_condicion_socioeconomica,62.99,indice_0_100,Captura territorial,Imbabura,Sierra
+10,Imbabura,2026-01,movilidad_promedio_diaria,129.9,viajes_por_1000_hab,Coordinación regional,Imbabura,Sierra
+10,Imbabura,2026-02,empleo_formal_pct,47.33,porcentaje,Administrativo,Imbabura,Sierra
+10,Imbabura,2026-02,estudiantes_matriculados,26732.0,personas,Portal público,Imbabura,Sierra
+10,Imbabura,2026-02,indice_condicion_socioeconomica,63.36,indice_0_100,Captura territorial,Imbabura,Sierra
+10,Imbabura,2026-02,movilidad_promedio_diaria,132.6,viajes_por_1000_hab,Coordinación regional,Imbabura,Sierra
+11,Loja,2026-01,empleo_formal_pct,51.23,porcentaje,Administrativo,Loja,Sierra
+11,Loja,2026-01,estudiantes_matriculados,27373.0,personas,Portal público,Loja,Sierra
+11,Loja,2026-01,indice_condicion_socioeconomica,62.98,indice_0_100,Captura territorial,Loja,Sierra
+11,Loja,2026-01,movilidad_promedio_diaria,130.2,viajes_por_1000_hab,Coordinación regional,Loja,Sierra
+11,Loja,2026-02,empleo_formal_pct,51.49,porcentaje,Administrativo,Loja,Sierra
+11,Loja,2026-02,estudiantes_matriculados,27960.0,personas,Portal público,Loja,Sierra
+11,Loja,2026-02,indice_condicion_socioeconomica,66.22,indice_0_100,Captura territorial,Loja,Sierra
+11,Loja,2026-02,movilidad_promedio_diaria,141.4,viajes_por_1000_hab,Coordinación regional,Loja,Sierra
+12,Los Ríos,2026-01,empleo_formal_pct,49.6,porcentaje,Administrativo,Los Ríos,Costa
+12,Los Ríos,2026-01,estudiantes_matriculados,28174.0,personas,Portal público,Los Ríos,Costa
+12,Los Ríos,2026-01,indice_condicion_socioeconomica,66.15,indice_0_100,Captura territorial,Los Ríos,Costa
+12,Los Ríos,2026-01,movilidad_promedio_diaria,140.6,viajes_por_1000_hab,Coordinación regional,Los Ríos,Costa
+12,Los Ríos,2026-02,empleo_formal_pct,49.48,porcentaje,Administrativo,Los Ríos,Costa
+12,Los Ríos,2026-02,estudiantes_matriculados,28467.0,personas,Portal público,Los Ríos,Costa
+12,Los Ríos,2026-02,indice_condicion_socioeconomica,64.93,indice_0_100,Captura territorial,Los Ríos,Costa
+12,Los Ríos,2026-02,movilidad_promedio_diaria,147.1,viajes_por_1000_hab,Coordinación regional,Los Ríos,Costa
+13,Manabí,2026-01,empleo_formal_pct,53.39,porcentaje,Administrativo,Manabí,Costa
+13,Manabí,2026-01,estudiantes_matriculados,28966.0,personas,Portal público,Manabí,Costa
+13,Manabí,2026-01,indice_condicion_socioeconomica,67.53,indice_0_100,Captura territorial,Manabí,Costa
+13,Manabí,2026-01,movilidad_promedio_diaria,144.2,viajes_por_1000_hab,Coordinación regional,Manabí,Costa
+13,Manabí,2026-02,empleo_formal_pct,51.08,porcentaje,Administrativo,Manabí,Costa
+13,Manabí,2026-02,estudiantes_matriculados,29830.0,personas,Portal público,Manabí,Costa
+13,Manabí,2026-02,indice_condicion_socioeconomica,66.04,indice_0_100,Captura territorial,Manabí,Costa
+13,Manabí,2026-02,movilidad_promedio_diaria,145.7,viajes_por_1000_hab,Coordinación regional,Manabí,Costa
+14,Morona Santiago,2026-01,empleo_formal_pct,49.76,porcentaje,Administrativo,Morona Santiago,Amazonía
+14,Morona Santiago,2026-01,estudiantes_matriculados,29922.0,personas,Portal público,Morona Santiago,Amazonía
+14,Morona Santiago,2026-01,indice_condicion_socioeconomica,65.87,indice_0_100,Captura territorial,Morona Santiago,Amazonía
+14,Morona Santiago,2026-01,movilidad_promedio_diaria,140.9,viajes_por_1000_hab,Coordinación regional,Morona Santiago,Amazonía
+14,Morona Santiago,2026-02,empleo_formal_pct,50.58,porcentaje,Administrativo,Morona Santiago,Amazonía
+14,Morona Santiago,2026-02,estudiantes_matriculados,30317.0,personas,Portal público,Morona Santiago,Amazonía
+14,Morona Santiago,2026-02,indice_condicion_socioeconomica,,indice_0_100,Captura territorial,Morona Santiago,Amazonía
+14,Morona Santiago,2026-02,movilidad_promedio_diaria,150.1,viajes_por_1000_hab,Coordinación regional,Morona Santiago,Amazonía
+15,Napo,2026-01,empleo_formal_pct,54.24,porcentaje,Administrativo,Napo,Amazonía
+15,Napo,2026-01,estudiantes_matriculados,30961.0,personas,Portal público,Napo,Amazonía
+15,Napo,2026-01,indice_condicion_socioeconomica,67.82,indice_0_100,Captura territorial,Napo,Amazonía
+15,Napo,2026-01,movilidad_promedio_diaria,151.4,viajes_por_1000_hab,Coordinación regional,Napo,Amazonía
+15,Napo,2026-02,empleo_formal_pct,53.82,porcentaje,Administrativo,Napo,Amazonía
+15,Napo,2026-02,estudiantes_matriculados,31355.0,personas,Portal público,Napo,Amazonía
+15,Napo,2026-02,indice_condicion_socioeconomica,69.66,indice_0_100,Captura territorial,Napo,Amazonía
+15,Napo,2026-02,movilidad_promedio_diaria,152.1,viajes_por_1000_hab,Coordinación regional,Napo,Amazonía
+16,Pastaza,2026-01,empleo_formal_pct,54.74,porcentaje,Administrativo,Pastaza,Amazonía
+16,Pastaza,2026-01,estudiantes_matriculados,31769.0,personas,Portal público,Pastaza,Amazonía
+16,Pastaza,2026-01,indice_condicion_socioeconomica,68.51,indice_0_100,Captura territorial,Pastaza,Amazonía
+16,Pastaza,2026-01,movilidad_promedio_diaria,148.2,viajes_por_1000_hab,Coordinación regional,Pastaza,Amazonía
+16,Pastaza,2026-02,empleo_formal_pct,55.15,porcentaje,Administrativo,Pastaza,Amazonía
+16,Pastaza,2026-02,estudiantes_matriculados,31946.0,personas,Portal público,Pastaza,Amazonía
+16,Pastaza,2026-02,indice_condicion_socioeconomica,70.44,indice_0_100,Captura territorial,Pastaza,Amazonía
+16,Pastaza,2026-02,movilidad_promedio_diaria,153.9,viajes_por_1000_hab,Coordinación regional,Pastaza,Amazonía
+17,Pichincha,2026-01,empleo_formal_pct,54.08,porcentaje,Administrativo,Pichincha,Sierra
+17,Pichincha,2026-01,estudiantes_matriculados,32421.0,personas,Portal público,Pichincha,Sierra
+17,Pichincha,2026-01,indice_condicion_socioeconomica,70.46,indice_0_100,Captura territorial,Pichincha,Sierra
+17,Pichincha,2026-01,movilidad_promedio_diaria,151.0,viajes_por_1000_hab,Coordinación regional,Pichincha,Sierra
+17,Pichincha,2026-02,empleo_formal_pct,57.07,porcentaje,Administrativo,Pichincha,Sierra
+17,Pichincha,2026-02,estudiantes_matriculados,32792.0,personas,Portal público,Pichincha,Sierra
+17,Pichincha,2026-02,indice_condicion_socioeconomica,72.29,indice_0_100,Captura territorial,Pichincha,Sierra
+17,Pichincha,2026-02,movilidad_promedio_diaria,162.9,viajes_por_1000_hab,Coordinación regional,Pichincha,Sierra
+18,Tungurahua,2026-01,empleo_formal_pct,53.99,porcentaje,Administrativo,Tungurahua,Sierra
+18,Tungurahua,2026-01,estudiantes_matriculados,33252.0,personas,Portal público,Tungurahua,Sierra
+18,Tungurahua,2026-01,indice_condicion_socioeconomica,72.73,indice_0_100,Captura territorial,Tungurahua,Sierra
+18,Tungurahua,2026-01,movilidad_promedio_diaria,161.8,viajes_por_1000_hab,Coordinación regional,Tungurahua,Sierra
+18,Tungurahua,2026-02,empleo_formal_pct,55.66,porcentaje,Administrativo,Tungurahua,Sierra
+18,Tungurahua,2026-02,estudiantes_matriculados,34074.0,personas,Portal público,Tungurahua,Sierra
+18,Tungurahua,2026-02,indice_condicion_socioeconomica,72.6,indice_0_100,Captura territorial,Tungurahua,Sierra
+18,Tungurahua,2026-02,movilidad_promedio_diaria,165.8,viajes_por_1000_hab,Coordinación regional,Tungurahua,Sierra
+19,Zamora Chinchipe,2026-01,empleo_formal_pct,56.95,porcentaje,Administrativo,Zamora Chinchipe,Amazonía
+19,Zamora Chinchipe,2026-01,estudiantes_matriculados,34401.0,personas,Portal público,Zamora Chinchipe,Amazonía
+19,Zamora Chinchipe,2026-01,indice_condicion_socioeconomica,71.07,indice_0_100,Captura territorial,Zamora Chinchipe,Amazonía
+19,Zamora Chinchipe,2026-01,movilidad_promedio_diaria,161.8,viajes_por_1000_hab,Coordinación regional,Zamora Chinchipe,Amazonía
+19,Zamora Chinchipe,2026-02,empleo_formal_pct,56.69,porcentaje,Administrativo,Zamora Chinchipe,Amazonía
+19,Zamora Chinchipe,2026-02,estudiantes_matriculados,34619.0,personas,Portal público,Zamora Chinchipe,Amazonía
+19,Zamora Chinchipe,2026-02,indice_condicion_socioeconomica,73.09,indice_0_100,Captura territorial,Zamora Chinchipe,Amazonía
+19,Zamora Chinchipe,2026-02,movilidad_promedio_diaria,164.7,viajes_por_1000_hab,Coordinación regional,Zamora Chinchipe,Amazonía
+20,Galápagos,2026-01,empleo_formal_pct,57.81,porcentaje,Administrativo,Galápagos,Insular
+20,Galápagos,2026-01,estudiantes_matriculados,35298.0,personas,Portal público,Galápagos,Insular
+20,Galápagos,2026-01,indice_condicion_socioeconomica,72.63,indice_0_100,Captura territorial,Galápagos,Insular
+20,Galápagos,2026-01,movilidad_promedio_diaria,160.1,viajes_por_1000_hab,Coordinación regional,Galápagos,Insular
+20,Galápagos,2026-02,empleo_formal_pct,57.19,porcentaje,Administrativo,Galápagos,Insular
+20,Galápagos,2026-02,estudiantes_matriculados,35638.0,personas,Portal público,Galápagos,Insular
+20,Galápagos,2026-02,indice_condicion_socioeconomica,72.48,indice_0_100,Captura territorial,Galápagos,Insular
+21,Sucumbíos,2026-01,empleo_formal_pct,57.72,porcentaje,Administrativo,Sucumbíos,Amazonía
+21,Sucumbíos,2026-01,estudiantes_matriculados,36147.0,personas,Portal público,Sucumbíos,Amazonía
+21,Sucumbíos,2026-01,indice_condicion_socioeconomica,74.54,indice_0_100,Captura territorial,Sucumbíos,Amazonía
+21,Sucumbíos,2026-01,movilidad_promedio_diaria,172.1,viajes_por_1000_hab,Coordinación regional,Sucumbíos,Amazonía
+21,Sucumbíos,2026-02,empleo_formal_pct,55.23,porcentaje,Administrativo,Sucumbíos,Amazonía
+21,Sucumbíos,2026-02,estudiantes_matriculados,36458.0,personas,Portal público,Sucumbíos,Amazonía
+21,Sucumbíos,2026-02,indice_condicion_socioeconomica,74.42,indice_0_100,Captura territorial,Sucumbíos,Amazonía
+21,Sucumbíos,2026-02,movilidad_promedio_diaria,174.3,viajes_por_1000_hab,Coordinación regional,Sucumbíos,Amazonía
+22,Orellana,2026-01,empleo_formal_pct,56.04,porcentaje,Administrativo,Orellana,Amazonía
+22,Orellana,2026-01,estudiantes_matriculados,36770.0,personas,Portal público,Orellana,Amazonía
+22,Orellana,2026-01,indice_condicion_socioeconomica,74.44,indice_0_100,Captura territorial,Orellana,Amazonía
+22,Orellana,2026-01,movilidad_promedio_diaria,167.8,viajes_por_1000_hab,Coordinación regional,Orellana,Amazonía
+22,Orellana,2026-02,empleo_formal_pct,57.15,porcentaje,Administrativo,Orellana,Amazonía
+22,Orellana,2026-02,estudiantes_matriculados,37124.0,personas,Portal público,Orellana,Amazonía
+22,Orellana,2026-02,indice_condicion_socioeconomica,77.36,indice_0_100,Captura territorial,Orellana,Amazonía
+22,Orellana,2026-02,movilidad_promedio_diaria,171.8,viajes_por_1000_hab,Coordinación regional,Orellana,Amazonía
+23,Santo Domingo de los Tsáchilas,2026-01,empleo_formal_pct,56.0,porcentaje,Administrativo,Santo Domingo de los Tsáchilas,Costa
+23,Santo Domingo de los Tsáchilas,2026-01,estudiantes_matriculados,37391.0,personas,Portal público,Santo Domingo de los Tsáchilas,Costa
+23,Santo Domingo de los Tsáchilas,2026-01,indice_condicion_socioeconomica,73.92,indice_0_100,Captura territorial,Santo Domingo de los Tsáchilas,Costa
+23,Santo Domingo de los Tsáchilas,2026-01,movilidad_promedio_diaria,174.3,viajes_por_1000_hab,Coordinación regional,Santo Domingo de los Tsáchilas,Costa
+23,Santo Domingo de los Tsáchilas,2026-02,empleo_formal_pct,57.56,porcentaje,Administrativo,Santo Domingo de los Tsáchilas,Costa
+23,Santo Domingo de los Tsáchilas,2026-02,estudiantes_matriculados,38271.0,personas,Portal público,Santo Domingo de los Tsáchilas,Costa
+23,Santo Domingo de los Tsáchilas,2026-02,indice_condicion_socioeconomica,77.41,indice_0_100,Captura territorial,Santo Domingo de los Tsáchilas,Costa
+23,Santo Domingo de los Tsáchilas,2026-02,movilidad_promedio_diaria,173.4,viajes_por_1000_hab,Coordinación regional,Santo Domingo de los Tsáchilas,Costa
+24,Santa Elena,2026-01,empleo_formal_pct,56.81,porcentaje,Administrativo,Santa Elena,Costa
+24,Santa Elena,2026-01,estudiantes_matriculados,38605.0,personas,Portal público,Santa Elena,Costa
+24,Santa Elena,2026-01,indice_condicion_socioeconomica,77.18,indice_0_100,Captura territorial,Santa Elena,Costa
+24,Santa Elena,2026-01,movilidad_promedio_diaria,179.1,viajes_por_1000_hab,Coordinación regional,Santa Elena,Costa
+24,Santa Elena,2026-02,empleo_formal_pct,58.49,porcentaje,Administrativo,Santa Elena,Costa
+24,Santa Elena,2026-02,estudiantes_matriculados,38693.0,personas,Portal público,Santa Elena,Costa
+24,Santa Elena,2026-02,indice_condicion_socioeconomica,75.94,indice_0_100,Captura territorial,Santa Elena,Costa
+24,Santa Elena,2026-02,movilidad_promedio_diaria,184.0,viajes_por_1000_hab,Coordinación regional,Santa Elena,Costa
+99,Jurisdicción sin catálogo,2026-02,movilidad_promedio_diaria,166.6,viajes_por_1000_hab,Coordinación regional,,

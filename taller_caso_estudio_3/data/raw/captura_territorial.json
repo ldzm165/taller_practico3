@@ -1,0 +1,922 @@
+{
+  "metadata": {
+    "fuente": "aplicacion_captura_territorial",
+    "fecha_generacion": "2026-03-05",
+    "registros_recuperados": 48,
+    "estructura": "anidada"
+  },
+  "registros": [
+    {
+      "id_captura": "CAP001",
+      "territorio": {
+        "cod_provincia": "01",
+        "provincia": "Azuay",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 57.81,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP002",
+      "territorio": {
+        "cod_provincia": "01",
+        "provincia": "Azuay",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 57.13,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP003",
+      "territorio": {
+        "cod_provincia": "02",
+        "provincia": "Bolívar",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 55.3,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP004",
+      "territorio": {
+        "cod_provincia": "02",
+        "provincia": "Bolívar",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 58.54,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP005",
+      "territorio": {
+        "cod_provincia": "03",
+        "provincia": "Cañar",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 59.49,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP006",
+      "territorio": {
+        "cod_provincia": "03",
+        "provincia": "Cañar",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 57.46,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP007",
+      "territorio": {
+        "cod_provincia": "04",
+        "provincia": "Carchi",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 58.71,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP008",
+      "territorio": {
+        "cod_provincia": "04",
+        "provincia": "Carchi",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 60.13,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP009",
+      "territorio": {
+        "cod_provincia": "05",
+        "provincia": "Cotopaxi",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 61.36,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP010",
+      "territorio": {
+        "cod_provincia": "05",
+        "provincia": "Cotopaxi",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 62.32,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP011",
+      "territorio": {
+        "cod_provincia": "06",
+        "provincia": "Chimborazo",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 61.42,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP012",
+      "territorio": {
+        "cod_provincia": "06",
+        "provincia": "Chimborazo",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 62.26,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP013",
+      "territorio": {
+        "cod_provincia": "07",
+        "provincia": "El Oro",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 62.15,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP014",
+      "territorio": {
+        "cod_provincia": "07",
+        "provincia": "El Oro",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 62.0,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP015",
+      "territorio": {
+        "cod_provincia": "08",
+        "provincia": "Esmeraldas",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 62.89,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP016",
+      "territorio": {
+        "cod_provincia": "08",
+        "provincia": "Esmeraldas",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 62.79,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP017",
+      "territorio": {
+        "cod_provincia": "09",
+        "provincia": "Guayas",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 64.7,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP018",
+      "territorio": {
+        "cod_provincia": "09",
+        "provincia": "Guayas",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 64.01,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP019",
+      "territorio": {
+        "cod_provincia": "10",
+        "provincia": "Imbabura",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 62.99,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP020",
+      "territorio": {
+        "cod_provincia": "10",
+        "provincia": "Imbabura",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 63.36,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP021",
+      "territorio": {
+        "cod_provincia": "11",
+        "provincia": "Loja",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 62.98,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP022",
+      "territorio": {
+        "cod_provincia": "11",
+        "provincia": "Loja",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 66.22,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP023",
+      "territorio": {
+        "cod_provincia": "12",
+        "provincia": "Los Ríos",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 66.15,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP024",
+      "territorio": {
+        "cod_provincia": "12",
+        "provincia": "Los Ríos",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 64.93,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP025",
+      "territorio": {
+        "cod_provincia": "13",
+        "provincia": "Manabí",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 67.53,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP026",
+      "territorio": {
+        "cod_provincia": "13",
+        "provincia": "Manabí",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 66.04,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP027",
+      "territorio": {
+        "cod_provincia": "14",
+        "provincia": "Morona Santiago",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 65.87,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP028",
+      "territorio": {
+        "cod_provincia": "14",
+        "provincia": "Morona Santiago",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": null,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP029",
+      "territorio": {
+        "cod_provincia": "15",
+        "provincia": "Napo",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 67.82,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP030",
+      "territorio": {
+        "cod_provincia": "15",
+        "provincia": "Napo",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 69.66,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP031",
+      "territorio": {
+        "cod_provincia": "16",
+        "provincia": "Pastaza",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 68.51,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP032",
+      "territorio": {
+        "cod_provincia": "16",
+        "provincia": "Pastaza",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 70.44,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP033",
+      "territorio": {
+        "cod_provincia": "17",
+        "provincia": "Pichincha",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 70.46,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP034",
+      "territorio": {
+        "cod_provincia": "17",
+        "provincia": "Pichincha",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 72.29,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP035",
+      "territorio": {
+        "cod_provincia": "18",
+        "provincia": "Tungurahua",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 72.73,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP036",
+      "territorio": {
+        "cod_provincia": "18",
+        "provincia": "Tungurahua",
+        "region": "Sierra"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 72.6,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP037",
+      "territorio": {
+        "cod_provincia": "19",
+        "provincia": "Zamora Chinchipe",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 71.07,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP038",
+      "territorio": {
+        "cod_provincia": "19",
+        "provincia": "Zamora Chinchipe",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 73.09,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP039",
+      "territorio": {
+        "cod_provincia": "20",
+        "provincia": "Galápagos",
+        "region": "Insular"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 72.63,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP040",
+      "territorio": {
+        "cod_provincia": "20",
+        "provincia": "Galápagos",
+        "region": "Insular"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 72.48,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP041",
+      "territorio": {
+        "cod_provincia": "21",
+        "provincia": "Sucumbíos",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 74.54,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP042",
+      "territorio": {
+        "cod_provincia": "21",
+        "provincia": "Sucumbíos",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 74.42,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP043",
+      "territorio": {
+        "cod_provincia": "22",
+        "provincia": "Orellana",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 74.44,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP044",
+      "territorio": {
+        "cod_provincia": "22",
+        "provincia": "Orellana",
+        "region": "Amazonía"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 77.36,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP045",
+      "territorio": {
+        "cod_provincia": "23",
+        "provincia": "Santo Domingo de los Tsáchilas",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 73.92,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP046",
+      "territorio": {
+        "cod_provincia": "23",
+        "provincia": "Santo Domingo de los Tsáchilas",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 77.41,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP047",
+      "territorio": {
+        "cod_provincia": "24",
+        "provincia": "Santa Elena",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-01-31",
+        "periodo": "2026-01",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 77.18,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    },
+    {
+      "id_captura": "CAP048",
+      "territorio": {
+        "cod_provincia": "24",
+        "provincia": "Santa Elena",
+        "region": "Costa"
+      },
+      "medicion": {
+        "fecha": "2026-02-28",
+        "periodo": "2026-02",
+        "indicador": "indice_condicion_socioeconomica",
+        "valor": 75.94,
+        "unidad": "indice_0_100"
+      },
+      "dispositivo": {
+        "aplicacion": "CapturaTerritorial",
+        "version": "2.1"
+      }
+    }
+  ]
+}

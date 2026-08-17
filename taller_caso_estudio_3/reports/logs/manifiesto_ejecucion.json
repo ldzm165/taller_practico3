@@ -1,0 +1,17 @@
+{
+    "fecha_iso": "2026-08-16T18:59:02",
+    "version_python": "3.14.6",
+    "version_pandas": "3.0.5",
+    "version_numpy": "2.5.1",
+    "entorno": "Local Workstation",
+    "responsable": "Equipo",
+    "archivo_salida": "indicadores_consolidado.csv",
+    "archivos_procesados": 5,
+    "registros_leidos": 217,
+    "duplicados_eliminados": 1,
+    "claves_sin_correspondencia": 1,
+    "valores_nulos": 2,
+    "filas_salida": 192,
+    "columnas_salida": 9,
+    "sha256": "c770337ed20b7556027b75a01a02dd723618bb491ef17509fc4f2541c3e4936f"
+}

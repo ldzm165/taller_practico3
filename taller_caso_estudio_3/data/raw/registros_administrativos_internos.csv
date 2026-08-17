@@ -1,0 +1,50 @@
+﻿id_registro,cod_provincia,provincia,fecha_registro,periodo,tipo_indicador,valor,unidad,fuente,estado_registro
+ADM001,01,Azuay,2026-01-31,2026-01,empleo_formal_pct,43.4,porcentaje,registro_administrativo_interno,VALIDO
+ADM002,01,Azuay,2026-02-28,2026-02,empleo_formal_pct,41.13,porcentaje,registro_administrativo_interno,VALIDO
+ADM003,02,Bolívar,2026-01-31,2026-01,empleo_formal_pct,42.28,porcentaje,registro_administrativo_interno,VALIDO
+ADM004,02,Bolívar,2026-02-28,2026-02,empleo_formal_pct,42.82,porcentaje,registro_administrativo_interno,VALIDO
+ADM005,03,Cañar,2026-01-31,2026-01,empleo_formal_pct,45.28,porcentaje,registro_administrativo_interno,VALIDO
+ADM006,03,Cañar,2026-02-28,2026-02,empleo_formal_pct,45.78,porcentaje,registro_administrativo_interno,VALIDO
+ADM007,04,Carchi,2026-01-31,2026-01,empleo_formal_pct,46.76,porcentaje,registro_administrativo_interno,VALIDO
+ADM008,04,Carchi,2026-02-28,2026-02,empleo_formal_pct,43.53,porcentaje,registro_administrativo_interno,VALIDO
+ADM009,05,Cotopaxi,2026-01-31,2026-01,empleo_formal_pct,45.11,porcentaje,registro_administrativo_interno,VALIDO
+ADM010,05,Cotopaxi,2026-02-28,2026-02,empleo_formal_pct,43.95,porcentaje,registro_administrativo_interno,VALIDO
+ADM011,06,Chimborazo,2026-01-31,2026-01,empleo_formal_pct,44.79,porcentaje,registro_administrativo_interno,VALIDO
+ADM012,06,Chimborazo,2026-02-28,2026-02,empleo_formal_pct,47.03,porcentaje,registro_administrativo_interno,VALIDO
+ADM013,07,El Oro,2026-01-31,2026-01,empleo_formal_pct,44.53,porcentaje,registro_administrativo_interno,VALIDO
+ADM014,07,El Oro,2026-02-28,2026-02,empleo_formal_pct,46.19,porcentaje,registro_administrativo_interno,VALIDO
+ADM015,08,Esmeraldas,2026-01-31,2026-01,empleo_formal_pct,48.35,porcentaje,registro_administrativo_interno,VALIDO
+ADM016,08,Esmeraldas,2026-02-28,2026-02,empleo_formal_pct,48.62,porcentaje,registro_administrativo_interno,VALIDO
+ADM017,09,Guayas,2026-01-31,2026-01,empleo_formal_pct,46.9,porcentaje,registro_administrativo_interno,VALIDO
+ADM018,09,Guayas,2026-02-28,2026-02,empleo_formal_pct,49.55,porcentaje,registro_administrativo_interno,VALIDO
+ADM019,10,Imbabura,2026-01-31,2026-01,empleo_formal_pct,50.55,porcentaje,registro_administrativo_interno,VALIDO
+ADM020,10,Imbabura,2026-02-28,2026-02,empleo_formal_pct,47.33,porcentaje,registro_administrativo_interno,VALIDO
+ADM021,11,Loja,2026-01-31,2026-01,empleo_formal_pct,51.23,porcentaje,registro_administrativo_interno,VALIDO
+ADM022,11,Loja,2026-02-28,2026-02,empleo_formal_pct,51.49,porcentaje,registro_administrativo_interno,VALIDO
+ADM023,12,Los Ríos,2026-01-31,2026-01,empleo_formal_pct,49.6,porcentaje,registro_administrativo_interno,VALIDO
+ADM024,12,Los Ríos,2026-02-28,2026-02,empleo_formal_pct,49.48,porcentaje,registro_administrativo_interno,VALIDO
+ADM025,13,Manabí,2026-01-31,2026-01,empleo_formal_pct,53.39,porcentaje,registro_administrativo_interno,VALIDO
+ADM026,13,Manabí,2026-02-28,2026-02,empleo_formal_pct,51.08,porcentaje,registro_administrativo_interno,VALIDO
+ADM027,14,Morona Santiago,2026-01-31,2026-01,empleo_formal_pct,49.76,porcentaje,registro_administrativo_interno,VALIDO
+ADM028,14,Morona Santiago,2026-02-28,2026-02,empleo_formal_pct,50.58,porcentaje,registro_administrativo_interno,VALIDO
+ADM029,15,Napo,2026-01-31,2026-01,empleo_formal_pct,54.24,porcentaje,registro_administrativo_interno,VALIDO
+ADM030,15,Napo,2026-02-28,2026-02,empleo_formal_pct,53.82,porcentaje,registro_administrativo_interno,VALIDO
+ADM031,16,Pastaza,2026-01-31,2026-01,empleo_formal_pct,54.74,porcentaje,registro_administrativo_interno,VALIDO
+ADM032,16,Pastaza,2026-02-28,2026-02,empleo_formal_pct,55.15,porcentaje,registro_administrativo_interno,VALIDO
+ADM033,17,Pichincha,2026-01-31,2026-01,empleo_formal_pct,54.08,porcentaje,registro_administrativo_interno,VALIDO
+ADM034,17,Pichincha,2026-02-28,2026-02,empleo_formal_pct,57.07,porcentaje,registro_administrativo_interno,VALIDO
+ADM035,18,Tungurahua,2026-01-31,2026-01,empleo_formal_pct,53.99,porcentaje,registro_administrativo_interno,VALIDO
+ADM036,18,Tungurahua,2026-02-28,2026-02,empleo_formal_pct,55.66,porcentaje,registro_administrativo_interno,VALIDO
+ADM037,19,Zamora Chinchipe,2026-01-31,2026-01,empleo_formal_pct,56.95,porcentaje,registro_administrativo_interno,VALIDO
+ADM038,19,Zamora Chinchipe,2026-02-28,2026-02,empleo_formal_pct,56.69,porcentaje,registro_administrativo_interno,VALIDO
+ADM039,20,Galápagos,2026-01-31,2026-01,empleo_formal_pct,57.81,porcentaje,registro_administrativo_interno,VALIDO
+ADM040,20,Galápagos,2026-02-28,2026-02,empleo_formal_pct,57.19,porcentaje,registro_administrativo_interno,VALIDO
+ADM041,21,Sucumbíos,2026-01-31,2026-01,empleo_formal_pct,57.72,porcentaje,registro_administrativo_interno,VALIDO
+ADM042,21,Sucumbíos,2026-02-28,2026-02,empleo_formal_pct,55.23,porcentaje,registro_administrativo_interno,VALIDO
+ADM043,22,Orellana,2026-01-31,2026-01,empleo_formal_pct,56.04,porcentaje,registro_administrativo_interno,VALIDO
+ADM044,22,Orellana,2026-02-28,2026-02,empleo_formal_pct,57.15,porcentaje,registro_administrativo_interno,VALIDO
+ADM045,23,Santo Domingo de los Tsáchilas,2026-01-31,2026-01,empleo_formal_pct,56.0,porcentaje,registro_administrativo_interno,VALIDO
+ADM046,23,Santo Domingo de los Tsáchilas,2026-02-28,2026-02,empleo_formal_pct,57.56,porcentaje,registro_administrativo_interno,VALIDO
+ADM047,24,Santa Elena,2026-01-31,2026-01,empleo_formal_pct,56.81,porcentaje,registro_administrativo_interno,VALIDO
+ADM048,24,Santa Elena,2026-02-28,2026-02,empleo_formal_pct,58.49,porcentaje,registro_administrativo_interno,VALIDO
+ADM049,09,Guayas,2026-01-31,2026-01,empleo_formal_pct,46.9,porcentaje,registro_administrativo_interno,VALIDO

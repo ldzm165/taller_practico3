@@ -1,0 +1,49 @@
+cod_provincia;Provincia;periodo;indicador;valor_indicador;unidad;fecha_descarga
+01;Azuay;2026-01;estudiantes_matriculados;18923;personas;2026-03-05
+01;Azuay;2026-02;estudiantes_matriculados;19216;personas;2026-03-05
+02;Bolívar;2026-01;estudiantes_matriculados;19779;personas;2026-03-05
+02;Bolívar;2026-02;estudiantes_matriculados;20263;personas;2026-03-05
+03;Cañar;2026-01;estudiantes_matriculados;20464;personas;2026-03-05
+03;Cañar;2026-02;estudiantes_matriculados;21023;personas;2026-03-05
+04;Carchi;2026-01;estudiantes_matriculados;21173;personas;2026-03-05
+04;Carchi;2026-02;estudiantes_matriculados;21775;personas;2026-03-05
+05;Cotopaxi;2026-01;estudiantes_matriculados;22496;personas;2026-03-05
+05;Cotopaxi;2026-02;estudiantes_matriculados;22700;personas;2026-03-05
+06;Chimborazo;2026-01;estudiantes_matriculados;22967;personas;2026-03-05
+06;Chimborazo;2026-02;estudiantes_matriculados;;personas;2026-03-05
+07;El Oro;2026-01;estudiantes_matriculados;24038;personas;2026-03-05
+07;El Oro;2026-02;estudiantes_matriculados;24426;personas;2026-03-05
+08;Esmeraldas;2026-01;estudiantes_matriculados;25070;personas;2026-03-05
+08;Esmeraldas;2026-02;estudiantes_matriculados;25224;personas;2026-03-05
+09;Guayas;2026-01;estudiantes_matriculados;25682;personas;2026-03-05
+09;Guayas;2026-02;estudiantes_matriculados;25907;personas;2026-03-05
+10;Imbabura;2026-01;estudiantes_matriculados;26434;personas;2026-03-05
+10;Imbabura;2026-02;estudiantes_matriculados;26732;personas;2026-03-05
+11;Loja;2026-01;estudiantes_matriculados;27373;personas;2026-03-05
+11;Loja;2026-02;estudiantes_matriculados;27960;personas;2026-03-05
+12;Los Ríos;2026-01;estudiantes_matriculados;28174;personas;2026-03-05
+12;Los Ríos;2026-02;estudiantes_matriculados;28467;personas;2026-03-05
+13;Manabí;2026-01;estudiantes_matriculados;28966;personas;2026-03-05
+13;Manabí;2026-02;estudiantes_matriculados;29830;personas;2026-03-05
+14;Morona Santiago;2026-01;estudiantes_matriculados;29922;personas;2026-03-05
+14;Morona Santiago;2026-02;estudiantes_matriculados;30317;personas;2026-03-05
+15;Napo;2026-01;estudiantes_matriculados;30961;personas;2026-03-05
+15;Napo;2026-02;estudiantes_matriculados;31355;personas;2026-03-05
+16;Pastaza;2026-01;estudiantes_matriculados;31769;personas;2026-03-05
+16;Pastaza;2026-02;estudiantes_matriculados;31946;personas;2026-03-05
+17;Pichincha;2026-01;estudiantes_matriculados;32421;personas;2026-03-05
+17;Pichincha;2026-02;estudiantes_matriculados;32792;personas;2026-03-05
+18;Tungurahua;2026-01;estudiantes_matriculados;33252;personas;2026-03-05
+18;Tungurahua;2026-02;estudiantes_matriculados;34074;personas;2026-03-05
+19;Zamora Chinchipe;2026-01;estudiantes_matriculados;34401;personas;2026-03-05
+19;Zamora Chinchipe;2026-02;estudiantes_matriculados;34619;personas;2026-03-05
+20;Galápagos;2026-01;estudiantes_matriculados;35298;personas;2026-03-05
+20;Galápagos;2026-02;estudiantes_matriculados;35638;personas;2026-03-05
+21;Sucumbíos;2026-01;estudiantes_matriculados;36147;personas;2026-03-05
+21;Sucumbíos;2026-02;estudiantes_matriculados;36458;personas;2026-03-05
+22;Orellana;2026-01;estudiantes_matriculados;36770;personas;2026-03-05
+22;Orellana;2026-02;estudiantes_matriculados;37124;personas;2026-03-05
+23;Santo Domingo de los Tsáchilas;2026-01;estudiantes_matriculados;37391;personas;2026-03-05
+23;Santo Domingo de los Tsáchilas;2026-02;estudiantes_matriculados;38271;personas;2026-03-05
+24;Santa Elena;2026-01;estudiantes_matriculados;38605;personas;2026-03-05
+24;Santa Elena;2026-02;estudiantes_matriculados;38693;personas;2026-03-05
